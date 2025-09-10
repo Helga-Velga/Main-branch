@@ -33,6 +33,6 @@ public class DeleteRequest {
         assertEquals("https://postman-echo.com/delete", response.path("url"), "URL должен совпадать");
         assertNull(response.path("json"), "'json' должен быть null");
         assertTrue(response.path("files.isEmpty()"), "'files' должен быть пустым");
-        assertTrue(response.path("form.isEmpty()"), "'form' должен быть пустым");
+        assertTrue(response.path("form.isEmpty()"), "'form' должен быт пустым");
     }
 }
